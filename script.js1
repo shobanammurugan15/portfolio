@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOBANA M | Aspiring Full Stack Developer & CSE Student</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Professional portfolio of Shobana M, an aspiring Full Stack Developer and Computer Science and Engineering student. Discover projects, skills, education, and internship details.">
+    <meta name="keywords" content="Shobana M, Full Stack Developer, Computer Science Engineering student, portfolio, Human Backup Memory, VVIT, Bridgeon Skillversity, developer portfolio">
+    
+    <!-- CSS stylesheet link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome CDN for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. Page Loader -->
+    <div id="loader-wrapper">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">Loading Portfolio</div>
+    </div>
+
+    <!-- 2. Particle Effect Canvas & Floating Background Blobs -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="ambient-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- 3. Sticky Glassmorphism Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fa-solid fa-code"></i> SHOBANA.M
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle Navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+
+        <!-- 4. Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="ping-dot"></span> Available for Opportunities
+                    </div>
+                    <h1>Hi, I'm <span>Shobana M</span></h1>
+                    <h3 class="hero-subtitle">Aspiring Full Stack Developer | CSE Student</h3>
+                    <p class="hero-desc">
+                        Passionate Computer Science and Engineering student interested in building next-generation web applications, expanding cloud skills, and writing robust software architectures.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            View Project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Get in Touch <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal" style="transition-delay: 0.2s;">
+                    <div class="hero-image-card glass-panel">
+                        <img src="./2007.png" alt="SHOBANA M" width="300">
+                        </div>
+
+                        </div>
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. About Section -->
+        <section id="about">
+            <div class="section-header reveal">
+                <span class="subtitle">Brief Summary</span>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-details glass-panel reveal">
+                    <div class="about-text">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am currently pursuing a <strong>Bachelor of Engineering in Computer Science and Engineering</strong> at Varuvan Vadivelan Institute of Technology (2024 - 2028). My interest lies at the intersection of logical system design, algorithms, and frontend interfaces.
+                        </p>
+                        <p>
+                            I thoroughly enjoy learning modern framework concepts, building real-world projects, and sharpening my programming skills through continuous practice and collaborative coding.
+                        </p>
+                        <p>
+                            <strong>Career Ambition:</strong> My long-term career goal is to become an expert Full Stack Developer building scalable cloud infrastructures, while also exploring financial technology and banking services in the future.
+                        </p>
+                    </div>
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            Request Resume <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Education quick overview cards in About Section -->
+                <div class="about-education reveal" style="transition-delay: 0.2s;">
+                    <div class="edu-card glass-panel">
+                        <div class="edu-icon-box">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h4>Bachelor of Engineering (B.E)</h4>
+                            <div class="edu-meta">CSE | VVIT</div>
+                            <p>Current studies in Computer Science, database administration, and software development methodologies (2024 - 2028).</p>
+                        </div>
+                    </div>
+                    <div class="edu-card glass-panel">
+                        <div class="edu-icon-box">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h4>LAUNCHPAD-14 Internship</h4>
+                            <div class="edu-meta">Full Stack Developer Intern | Bridgeon</div>
+                            <p>Practical developer training in full stack web architectures, building responsive interfaces, and revision control workflows with Git.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Skills Section -->
+        <section id="skills">
+            <div class="section-header reveal">
+                <span class="subtitle">My Stack</span>
+                <h2>Technical Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                
+                <!-- Category 1: Languages -->
+                <div class="skills-category glass-panel reveal">
+                    <h3><i class="fa-solid fa-code" style="color: var(--primary);"></i> Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Frontend -->
+                <div class="skills-category glass-panel reveal" style="transition-delay: 0.15s;">
+                    <h3><i class="fa-solid fa-laptop-code" style="color: var(--secondary);"></i> Frontend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>CSS3</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3: Developer Tools -->
+                <div class="skills-category glass-panel reveal" style="transition-delay: 0.3s;">
+                    <h3><i class="fa-solid fa-screwdriver-wrench" style="color: var(--primary);"></i> Tools & Utility</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>VS Code</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>GitHub</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Canva</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-level="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7. Projects Section -->
+        <section id="projects">
+            <div class="section-header reveal">
+                <span class="subtitle">Showcase Portfolio</span>
+                <h2>Projects</h2>
+            </div>
+            <div class="project-showcase">
+                
+                <!-- Flagship Project Card -->
+                <div class="project-card glass-panel reveal">
+                    <div class="project-visual">
+                        <!-- Premium mockup visual -->
+                        <img src="assets/project_backup.png" alt="Human Backup Memory UI Mockup">
+                    </div>
+                    <div class="project-details">
+                        <span class="project-tag">Featured Project</span>
+                        <h3>Human Backup Memory</h3>
+                        <p class="project-desc">
+                            A smart digital archive system designed to secure, organize, and quickly retrieve personal memories, timelines, documents, experiences, and logs. It serves as a secure backup for personal history with an intuitive search index.
+                        </p>
+                        
+                        <div class="project-features">
+                            <h4>Key Features</h4>
+                            <ul class="features-list">
+                                <li><i class="fa-solid fa-shield-halved"></i> Secure memory vaults</li>
+                                <li><i class="fa-solid fa-magnifying-glass"></i> Smart index search</li>
+                                <li><i class="fa-solid fa-microphone"></i> Voice & text inputs</li>
+                                <li><i class="fa-solid fa-timeline"></i> Interactive Timeline</li>
+                                <li><i class="fa-solid fa-clock-rotate-left"></i> Backup & recovery</li>
+                                <li><i class="fa-solid fa-robot"></i> AI-powered cues</li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-stack-title">Tech Stack:</div>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>SQLite / MySQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Machine Learning</span>
+                            <span>Cloud Storage APIs</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="#contact" class="btn btn-primary btn-sm">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/shobanammurugan15" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                                Codebase <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 8. Experience & Education Timeline -->
+        <section id="experience">
+            <div class="section-header reveal">
+                <span class="subtitle">History Timeline</span>
+                <h2>Education & Experience</h2>
+            </div>
+            <div class="experience-timeline">
+                <div class="timeline-line"></div>
+
+                <!-- Node 1: Current College CSE (Education) -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3>Bachelor of Engineering (B.E) - CSE</h3>
+                            <span class="timeline-date">2024 - 2028</span>
+                        </div>
+                        <div class="timeline-company">Varuvan Vadivelan Institute of Technology</div>
+                        <p class="timeline-desc">
+                            Enrolled in B.E Computer Science and Engineering, focusing on Core Algorithms, Data Structures, OOPs, DBMS (SQL/NoSQL), and Full Stack technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Node 2: Internship (Experience) -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3>LAUNCHPAD-14 Full Stack Development</h3>
+                            <span class="timeline-date">15 Days</span>
+                        </div>
+                        <div class="timeline-company">Bridgeon Skillversity</div>
+                        <p class="timeline-desc">
+                            Worked under senior developer mentors during the training internship. Responsibilities included:
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li><i class="fa-solid fa-circle-check"></i> Mastered modular web layouts and DOM interaction scripts.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Deployed and revision-tracked tasks using GitHub branch patterns.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Solved interactive mock problems under peer programming reviews.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Node 3: Higher Secondary (Education) -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3>Higher Secondary Education (HSC)</h3>
+                            <span class="timeline-date">July 2023 - May 2024</span>
+                        </div>
+                        <div class="timeline-company">Government Girls Higher Secondary School</div>
+                        <p class="timeline-desc">
+                            Completed Secondary education in the Biology Stream, building a strong foundation in analytical methods, science, and mathematics.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Node 4: Secondary Education (Education) -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3>Secondary Education (SSLC)</h3>
+                            <span class="timeline-date">July 2021 - May 2022</span>
+                        </div>
+                        <div class="timeline-company">Government High School</div>
+                        <p class="timeline-desc">
+                            Finished general high school curriculum with a outstanding academic record in logic tasks and mathematics.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 9. Achievements & Certifications Section -->
+        <section id="achievements">
+            <div class="section-header reveal">
+                <span class="subtitle">Milestones</span>
+                <h2>Achievements & Certifications</h2>
+            </div>
+            <div class="achievements-grid">
+                
+                <!-- Achievements Column -->
+                <div class="achieve-column glass-panel reveal">
+                    <h3><i class="fa-solid fa-trophy" style="color: var(--primary);"></i> Achievements</h3>
+                    <div class="achieve-list">
+                        <div class="achieve-item">
+                            <div class="achieve-icon-box">
+                                <i class="fa-solid fa-flag-checkered"></i>
+                            </div>
+                            <div class="achieve-text">
+                                <h4>Completed LAUNCHPAD-14 Program</h4>
+                            </div>
+                        </div>
+                        <div class="achieve-item">
+                            <div class="achieve-icon-box">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                            <div class="achieve-text">
+                                <h4>Developed "Human Backup Memory"</h4>
+                            </div>
+                        </div>
+                        <div class="achieve-item">
+                            <div class="achieve-icon-box">
+                                <i class="fa-solid fa-arrow-trend-up"></i>
+                            </div>
+                            <div class="achieve-text">
+                                <h4>Continuously Upgrading Tech Stack</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Column -->
+                <div class="achieve-column glass-panel reveal" style="transition-delay: 0.2s;">
+                    <h3><i class="fa-solid fa-certificate" style="color: var(--secondary);"></i> Certifications</h3>
+                    <div class="achieve-list">
+                        <div class="achieve-item cert-item">
+                            <div class="achieve-icon-box">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div class="achieve-text">
+                                <h4>Full Stack Development Training Certificate</h4>
+                            </div>
+                        </div>
+                        <div class="achieve-item cert-item">
+                            <div class="achieve-icon-box">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="achieve-text">
+                                <h4>Launchpad-14 Completion Certificate</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 10. Contact Section -->
+        <section id="contact">
+            <div class="section-header reveal">
+                <span class="subtitle">Get in Touch</span>
+                <h2>Contact Me</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Info cards panel -->
+                <div class="contact-info-panel glass-panel reveal">
+                    <div class="contact-info-header">
+                        <h3>Connect Info</h3>
+                        <p>Let's collaborate on software development projects or chat about engineering positions!</p>
+                    </div>
+
+                    <div class="contact-cards">
+                        <!-- Email Card -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Email</span>
+                                <a href="mailto:shobanammurugan15@gmail.com">shobanammurugan15@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Phone</span>
+                                <p>+91 9500809701</p>
+                            </div>
+                        </div>
+
+                        <!-- Address Card -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <span>Address</span>
+                                <p>3/50 Ullaganahalli, Dharmapuri, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Network Buttons -->
+                    <div class="contact-socials">
+                        <a href="https://github.com/shobanammurugan15" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub Profile">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/Shobana M" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Form Panel -->
+                <div class="contact-form-panel glass-panel reveal" style="transition-delay: 0.2s;">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" class="form-control" placeholder="Project collaboration, hiring, etc." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" class="form-control" placeholder="Tell me about your ideas or inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Success Toast Notification -->
+    <div id="toast" class="toast-notif">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Thank you! Your message was submitted successfully.</span>
+    </div>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">SHOBANA M</div>
+            <div class="footer-copy">
+                &copy; 2026 SHOBANA M. All Rights Reserved.
+            </div>
+            <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Script file link -->
+    <script src="script.js"></script>
+</body>
+</html>
